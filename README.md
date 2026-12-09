@@ -2,18 +2,18 @@
 
 `@uninterface/fonts` supplies the optional shared Noto Sans Variable font set with language-aware Noto Sans SC/TC fallbacks. It owns font selection and delivery. Backends own component styles and native typography mappings.
 
+| Export | Delivery |
+|---|---|
+| `@uninterface/fonts/font.css` | Fetch the shared font set from a pinned version on jsDelivr. |
+| `@uninterface/fonts/font-bundled.css` | Bundle the same font set from local Fontsource assets. |
+
 ## Setup
 
-Choose one font entry, then always import the selected backend's stable stylesheet:
+Choose one of the two exports above when using this package. For choosing between shared,
+backend and application fonts, see **Typography and font delivery** in the Core documentation
+shipped with `@uninterface/uninterface`.
 
-| Choice | First import |
-|---|---|
-| Backend default · Network (recommended starting setup) | `@uninterface/backend/font.css` |
-| Backend default · Bundled | `@uninterface/backend/font-bundled.css` |
-| Uninterface default · Network | `@uninterface/fonts/font.css` |
-| Uninterface default · Bundled | `@uninterface/fonts/font-bundled.css` |
-
-1. Follow the selected backend's setup guide to resolve core and the backend. Run `npm install @uninterface/fonts` for either Uninterface-default choice.
+1. Follow the selected backend's setup guide to resolve Core and the backend. Run `npm install @uninterface/fonts`.
 2. Import exactly one font entry first, followed by backend styles. For Uninterface default · Network:
 
    ```ts
